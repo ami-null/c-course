@@ -5,7 +5,7 @@
 \input{../header_tikz.tex}
 
 
-\title{Algorithm, Pseudocode and Flowchart}
+\title{Algorithm and Flowchart}
 \author{Md. Aminul Islam Shazid}
 \date{}
 
@@ -270,120 +270,120 @@
     \end{frame}
 
 
-    \section{Pseudocode}
+%     \section{Pseudocode}
 
 
-    \begin{frame}{Purpose of Pseudocode}
-        \begin{itemize}
-            \item Represents algorithms in structured, human-readable code
-            \item Independent of programming language, but may include programming key-words
-            \item Easier to understand and refine before coding
-        \end{itemize}
-    \end{frame}
+%     \begin{frame}{Purpose of Pseudocode}
+%         \begin{itemize}
+%             \item Represents algorithms in structured, human-readable code
+%             \item Independent of programming language, but may include programming key-words
+%             \item Easier to understand and refine before coding
+%         \end{itemize}
+%     \end{frame}
 
 
-    \begin{frame}{Conventions}
-        \begin{itemize}
-            \item Use natural language mixed with structured logic
-            \item Variable names should be consistent and meaningful
-            \item Keywords like Input, If, While, For, Output, Function
-            \item Indentation to show block structure
-            \item Colons indicate the beginning of a block
-            \item Keywords like EndIf, EndWhile, EndFor, EndFunction to indicate the end of a code block
-            \item Pseudocode should be language-independent
-        \end{itemize}
-    \end{frame}
+%     \begin{frame}{Conventions}
+%         \begin{itemize}
+%             \item Use natural language mixed with structured logic
+%             \item Variable names should be consistent and meaningful
+%             \item Keywords like Input, If, While, For, Output, Function
+%             \item Indentation to show block structure
+%             \item Colons indicate the beginning of a block
+%             \item Keywords like EndIf, EndWhile, EndFor, EndFunction to indicate the end of a code block
+%             \item Pseudocode should be language-independent
+%         \end{itemize}
+%     \end{frame}
 
 
-    \begin{frame}[fragile]{Example pseudocode: Area of a Triangle}
-        \begin{verbatim}
-Start
-Input base, height
-Set area = base * height / 2
-Output area
-End
-        \end{verbatim}    
-    \end{frame}
+%     \begin{frame}[fragile]{Example pseudocode: Area of a Triangle}
+%         \begin{verbatim}
+% Start
+% Input base, height
+% Set area = base * height / 2
+% Output area
+% End
+%         \end{verbatim}    
+%     \end{frame}
 
 
-    \begin{frame}[fragile]{Example pseudocode: Factorial of a Number}
-        \begin{verbatim}
-Start
-Input n
-Set result = 1
-While n>1:
-    result = result * n
-    n = n - 1
-EndWhile
-Output result
-End
-        \end{verbatim}
-    \end{frame}
+%     \begin{frame}[fragile]{Example pseudocode: Factorial of a Number}
+%         \begin{verbatim}
+% Start
+% Input n
+% Set result = 1
+% While n>1:
+%     result = result * n
+%     n = n - 1
+% EndWhile
+% Output result
+% End
+%         \end{verbatim}
+%     \end{frame}
 
 
-    \begin{frame}{Functions}
-        \begin{itemize}
-            \item Collection of commands that perform a specific task
-            \item Groups together logic or commands that needs to be written across multiple places in a program
-            \item Usually given a name
-            \item Can call a function with its name followed by its parameters in brackets
-            \item Can have zero or more inputs. These inputs are known as parameter or arguments
-            \item Since a function is defined only once and subsequently called only using its name, this reduces code duplication leading to better readability and maintainability of code
-        \end{itemize}
-    \end{frame}
+%     \begin{frame}{Functions}
+%         \begin{itemize}
+%             \item Collection of commands that perform a specific task
+%             \item Groups together logic or commands that needs to be written across multiple places in a program
+%             \item Usually given a name
+%             \item Can call a function with its name followed by its parameters in brackets
+%             \item Can have zero or more inputs. These inputs are known as parameter or arguments
+%             \item Since a function is defined only once and subsequently called only using its name, this reduces code duplication leading to better readability and maintainability of code
+%         \end{itemize}
+%     \end{frame}
 
 
-    \begin{frame}[fragile]{Example Pseudocode: Function for Finding Factorial}
-        The following defines a function named \texttt{Factorial()} with a single input \texttt{n}.
-        \begin{verbatim}
-Function Factorial(n):
-    result = 1
-    While n>1:
-        result = result * n
-        n = n - 1
-    EndWhile
-    Return result
-EndFunction
-        \end{verbatim}
-        The \texttt{Return} keyword indicates which value to return to the caller of the function. It also marks the end of execution of a function.
-    \end{frame}
+%     \begin{frame}[fragile]{Example Pseudocode: Function for Finding Factorial}
+%         The following defines a function named \texttt{Factorial()} with a single input \texttt{n}.
+%         \begin{verbatim}
+% Function Factorial(n):
+%     result = 1
+%     While n>1:
+%         result = result * n
+%         n = n - 1
+%     EndWhile
+%     Return result
+% EndFunction
+%         \end{verbatim}
+%         The \texttt{Return} keyword indicates which value to return to the caller of the function. It also marks the end of execution of a function.
+%     \end{frame}
 
 
-    \begin{frame}{Recursion}
-        \begin{itemize}
-            \item Function calling itself to solve smaller subproblems
-            \item Example: factorial, Fibonacci
-            \item Must have a base case to terminate
-            \item A base case is a condition which when true, the function stops calling itself and returns the final result
-            \item The function must be able to reach its base case, otherwise it will turn into an infinite loop
-        \end{itemize}
-    \end{frame}
+%     \begin{frame}{Recursion}
+%         \begin{itemize}
+%             \item Function calling itself to solve smaller subproblems
+%             \item Example: factorial, Fibonacci
+%             \item Must have a base case to terminate
+%             \item A base case is a condition which when true, the function stops calling itself and returns the final result
+%             \item The function must be able to reach its base case, otherwise it will turn into an infinite loop
+%         \end{itemize}
+%     \end{frame}
 
 
-    \begin{frame}[fragile]{Example Pseudocode: Factorial of a Number using Recursion}
-        A recursive function (function that calls itself) named \verb|Factorial()| is defined that takes a single input:\\
+%     \begin{frame}[fragile]{Example Pseudocode: Factorial of a Number using Recursion}
+%         A recursive function (function that calls itself) named \verb|Factorial()| is defined that takes a single input:\\
 
-        \begin{verbatim}
-Function Factorial(n):
-    If (n==0):
-        Return 1
-    Else:
-        Return n * Factorial(n-1)
-    EndIf
-EndFunction
-        \end{verbatim}
+%         \begin{verbatim}
+% Function Factorial(n):
+%     If (n==0):
+%         Return 1
+%     Else:
+%         Return n * Factorial(n-1)
+%     EndIf
+% EndFunction
+%         \end{verbatim}
 
-        Note: ``a==b" checks whether a is equal to b, returns True if they are equal, otherwise, returns False.\\[0.5em]
+%         Note: ``a==b" checks whether a is equal to b, returns True if they are equal, otherwise, returns False.\\[0.5em]
 
-        Here, \texttt{Factorial(0)} returns \texttt{1}, it is the base case.
-    \end{frame}
+%         Here, \texttt{Factorial(0)} returns \texttt{1}, it is the base case.
+%     \end{frame}
 
 
     \begin{frame}{Best Practices}
     \begin{itemize}
         \item Keep flowcharts clean and uncluttered
         \item Use consistent symbols and indentation
-        \item Pseudocode should be language-independent
+        % \item Pseudocode should be language-independent
         \item Algorithms should be logically ordered and unambiguous
     \end{itemize}
     \end{frame}
@@ -452,35 +452,47 @@ EndFunction
     \end{frame}
 
 
-    \begin{frame}[fragile]{Pseudocode}
-        \begin{verbatim}
-Start
-Input n
-sum = 0
-i = 1
-While (i <= n):
-    If (i is even):
-        sum = sum + i 
-    EndIf
-    i = i + 1
-EndWhile
-Output sum
-End
-        \end{verbatim}
-    \end{frame}
+%     \begin{frame}[fragile]{Pseudocode}
+%         \begin{verbatim}
+% Start
+% Input n
+% sum = 0
+% i = 1
+% While (i <= n):
+%     If (i is even):
+%         sum = sum + i 
+%     EndIf
+%     i = i + 1
+% EndWhile
+% Output sum
+% End
+%         \end{verbatim}
+%     \end{frame}
 
 
     \begin{frame}[fragile]{Example: Find Whether a Number is Even or Odd}
-        \begin{verbatim}
-Start
-Input num
-If (num mod 2 == 0):
-    Output Even
-Else
-    Output Odd
-EndIf
-End
-        \end{verbatim}
+%         \begin{verbatim}
+% Start
+% Input num
+% If (num mod 2 == 0):
+%     Output Even
+% Else
+%     Output Odd
+% EndIf
+% End
+%         \end{verbatim}
+
+         \begin{enumerate}
+            \item Input a number, num
+            \item If (num mod 2 == 0):
+            \begin{enumerate}[i]
+                \item Output Even
+            \end{enumerate}
+            \item Else:
+            \begin{enumerate}[i]
+                \item Output Odd
+            \end{enumerate}
+        \end{enumerate}
 
         Note: In the above, $x \, \mathrm{mod} \, y$ returns the remainder when $x$ is divided by $y$.
     \end{frame}
@@ -488,66 +500,112 @@ End
 
     \begin{frame}[fragile]{Example: Solution of Quadratic Equation}
         The equation is given as: $ax^2 + bx + c = 0$
-        \begin{verbatim}
-Start
-Input a, b, c
-x1 = (-b + sqrt(b^2 - 4ac)) / 2a
-x2 = (-b - sqrt(b^2 - 4ac)) / 2a
-Output x1, x2
-End
-        \end{verbatim}
+%         \begin{verbatim}
+% Start
+% Input a, b, c
+% x1 = (-b + sqrt(b^2 - 4ac)) / 2a
+% x2 = (-b - sqrt(b^2 - 4ac)) / 2a
+% Output x1, x2
+% End
+%         \end{verbatim}
 
-        Note: In the above, \verb|sqrt(p)| returns the square root of p.
+        \begin{enumerate}
+            \item Input $a$, $b$, $c$
+            \item Let $x_1 = \dfrac{-b + \sqrt{b^2 - 4ac}}{2a}$
+            \item Let $x_2 = \dfrac{-b - \sqrt{b^2 - 4ac}}{2a}$
+            \item Output $x_1$, $x_2$
+        \end{enumerate}
+
+        % Note: In the above, \verb|sqrt(p)| returns the square root of p.
     \end{frame}
 
 
     \begin{frame}[fragile]{Example: Quadratic Equation: Handling Edge-Case}
         Sometimes a quadratic equation may not have real-valued solutions.
-        \begin{verbatim}
-Start
-Input a, b, c
-If (b^2 - 4ac) < 0:
-    Output: No real-valued soltions
-Else:
-    x1 = (-b + sqrt(b^2 - 4ac)) / 2a
-    x2 = (-b - sqrt(b^2 - 4ac)) / 2a
-    Output: x1, x2
-EndIf
-End
-        \end{verbatim}
+%         \begin{verbatim}
+% Start
+% Input a, b, c
+% If (b^2 - 4ac) < 0:
+%     Output: No real-valued soltions
+% Else:
+%     x1 = (-b + sqrt(b^2 - 4ac)) / 2a
+%     x2 = (-b - sqrt(b^2 - 4ac)) / 2a
+%     Output: x1, x2
+% EndIf
+% End
+%         \end{verbatim}
+
+        \begin{enumerate}
+            \item Input $a$, $b$, $c$
+            \item If $(b^2 - 4ac) < 0$:
+            \begin{enumerate}[i]
+                \item Output: No real-valued solutions
+            \end{enumerate}
+            \item Else:
+            \begin{enumerate}[i]
+                \item Let $x_1 = \dfrac{-b + \sqrt{b^2 - 4ac}}{2a}$
+                \item Let $x_2 = \dfrac{-b - \sqrt{b^2 - 4ac}}{2a}$
+                \item Output $x_1$, $x_2$
+            \end{enumerate}
+        \end{enumerate}
     \end{frame}
 
 
     \begin{frame}[fragile]{Example: Quadratic Equation: Handling Edge-Case (cont.)}
         Sometimes, there might be only one real-valued solution.
-        \begin{verbatim}
-Start
-Input a, b, c
-If (b^2 - 4ac) < 0:
-    Output: No real-valued soltions
-ElseIf (b^2 - 4ac) == 0:
-    x = -b / 2a
-    Output: x
-Else:
-    x1 = (-b + sqrt(b^2 - 4ac)) / 2a
-    x2 = (-b - sqrt(b^2 - 4ac)) / 2a
-    Output: x1, x2
-EndIf
-End
-        \end{verbatim}
+%         \begin{verbatim}
+% Start
+% Input a, b, c
+% If (b^2 - 4ac) < 0:
+%     Output: No real-valued soltions
+% ElseIf (b^2 - 4ac) == 0:
+%     x = -b / 2a
+%     Output: x
+% Else:
+%     x1 = (-b + sqrt(b^2 - 4ac)) / 2a
+%     x2 = (-b - sqrt(b^2 - 4ac)) / 2a
+%     Output: x1, x2
+% EndIf
+% End
+%         \end{verbatim}
+
+        \begin{enumerate}
+            \item Input $a$, $b$, $c$
+            \item If $(b^2 - 4ac) < 0$:
+            \begin{enumerate}[i]
+                \item Output: No real-valued solutions
+            \end{enumerate}
+            \item Else if $(b^2 - 4ac) = 0$:
+            \begin{enumerate}[i]
+                \item Let $x = \dfrac{-b}{2a}$
+                \item Output $x$
+            \end{enumerate}
+            \item Else:
+            \begin{enumerate}[i]
+                \item Let $x_1 = \dfrac{-b + \sqrt{b^2 - 4ac}}{2a}$
+                \item Let $x_2 = \dfrac{-b - \sqrt{b^2 - 4ac}}{2a}$
+                \item Output $x_1$, $x_2$
+            \end{enumerate}
+        \end{enumerate}
     \end{frame}
 
 
     \section{Exercises}
 
-    \begin{frame}{Exercises}
-    \begin{enumerate}
-        \item Design an algorithm and flow chart to find the largest of the three numbers
-        \item Develop pseudocode for computing the sum of the digits of a given integer
-        \item Write an algorithm and pseudocode to check whether a number is prime
-        \item Write a pseudocode for the Euclidean algorithm of finding GCD of two integers
-        \item Write a pseudocode for finding the LCM of two integers
-    \end{enumerate}
+    \begin{frame}[allowframebreaks]{Exercises}
+        \begin{enumerate}
+            \item Design an algorithm and flow chart to find the largest of the three numbers
+            \item Develop an algorithm for computing the sum of the digits of a given integer
+            \item Write an algorithm and pseudocode to check whether a number is prime
+            \item Write an algorithm for the Euclidean algorithm of finding GCD of two integers
+            \item Write an algorithm for finding the LCM of two integers
+            \item Draw a flowchart to find whether a given number is positive, negative, or zero
+            \item Write an algorithm to calculate the simple interest given principal, rate, and time
+            \item Design an algorithm and flowchart to print all multiples of 3 up to N
+            \item Draw a flowchart to find whether a given year is a leap year
+            \item Design an algorithm and flowchart to count the number of digits in a given integer
+            \item Write an algorithm to find the reverse of a given integer
+        \end{enumerate}
     \end{frame}
 
     \section*{Questions?}
