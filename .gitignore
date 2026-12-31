@@ -14,3 +14,5 @@ _minted/*
 .vscode/
 code-examples/*.exe
 code-examples/data.txt
+_site/
+.jekyll-cache/
