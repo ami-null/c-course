@@ -35,7 +35,7 @@
             \item \textbf{float}: single-precision decimals \\
                 \textit{Usage:} decimal data
             \item \textbf{double}: double-precision decimals\\
-                \textit{Usage:} precise calculations, finance
+                \textit{Usage:} precise calculations, scientific computing
             \item \textbf{char}: single character (1 byte, ASCII) \\
                 \textit{Usage:} characters, text handling
             \item \textbf{void}: represents no value \\
@@ -138,7 +138,7 @@
             \item \textbf{Assignment:} \textttbg{=}, \textttbg{+=}, \textttbg{-=}, \textttbg{*=}, \textttbg{/=} \\
                 Store values in variables or update them with shorthand forms
             \item \textbf{Increment or decrement:} \textttbg{++}, \textttbg{--}\textbf{:} 
-                \textttbg{++} increseases the value of a variable by 1, \textttbg{--} decreases the value of a variable by 1
+                \textttbg{++} increases the value of a variable by 1, \textttbg{--} decreases the value of a variable by 1
         \end{itemize}
     \end{frame}
 
@@ -210,7 +210,7 @@
     \end{frame}
 
 
-    \begin{frame}{Order of Evaluation and Precedence}
+    \begin{frame}{Operator Precedence}
         Operators in C follow a precedence hierarchy.
 
         \vspace{0.5em}
@@ -259,7 +259,7 @@
         \begin{itemize}
             \item Used to take input from the user
             \item General form: \textttbg{scanf("format string", \&variables);}
-            \item Format specifiers are the same as for \textttbg{printf()}
+            \item Format specifiers are the same as for \textttbg{printf()}, except that \textttbg{double} needs \textttbg{\%lf} (\textttbg{\%f} is only for \textttbg{float})
             \item Example: \textttbg{scanf("\%d", \&x);}
             \item In the above, the computer expects an integer value to be given as input by the user, then stores it in the variable \textttbg{x}
             \item Inputting multiple values: \textttbg{scanf("\%d \%d", \&x, \&y);}
@@ -277,7 +277,7 @@
                     \item \textttbg{scanf("\%d", \&x);}  % correct
                     \item Without \textttbg{\&}, the program will not know where to put the value
                 \end{itemize}
-            \item \textbf{Exception:} For strings (\textttbg{\%s}), the variable itself already holds an address, so no \textttbg{\&} is needed
+            \item \textbf{Exception:} For strings (\textttbg{\%s}), the array name is converted to the address of its first element, so no \textttbg{\&} is needed
         \end{itemize}
     \end{frame}
 
@@ -317,7 +317,7 @@
     \begin{frame}{Exercise}
         \begin{itemize}
             \item Write a C program that demonstrates the basic arithmetic operations
-            \item Write a C program that divides an 5 (integer) by 2 (integer), 5.0 (float) by 2 (integer), and 5 (integer) by 2.0 (float)
+            \item Write a C program that divides 5 (integer) by 2 (integer), 5.0 (double) by 2 (integer), and 5 (integer) by 2.0 (double)
             \item Guess the outputs:  \\
                 \textttbg{int x = 5; printf("\%d", x++);}  \\
                 \textttbg{int y = 5; printf("\%d", ++y);}

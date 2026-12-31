@@ -7,5 +7,5 @@ int main() {
 	
     fgets(s, sizeof(s), stdin);
 
-    printf("You wrote: \%s", s);
+    printf("You wrote: %s", s);
 }

@@ -103,21 +103,21 @@ printf("%d", *px);
 
 
     \begin{frame}[fragile]{Pointer Arithmetic}
-        Adding or subtracting integers moves a pointer by multiples of the pointed type's size. For example, in the case of integers, it moves by 4.
+        Adding or subtracting integers moves a pointer by multiples of the pointed type's size. For example, in the case of integers, it moves by 4 bytes.
 
         \inputminted[linenos]{C}{../code-examples/09_02_pointer-arithmetic-basic.c}
     \end{frame}
 
 
     \begin{frame}[fragile]{Array Name as Pointer}
-        The name of an array holds the memory address to the first element of that array:
+        In most expressions, the name of an array is converted to the address of its first element:
         \inputminted[linenos]{C}{../code-examples/09_03_arrays-and-pointers.c}
     \end{frame}
 
 
     \begin{frame}[fragile]{Printing an Array}
         \begin{minted}{c}
-int arr[] = {1, 2, 3, 4, 5}
+int arr[] = {1, 2, 3, 4, 5};
         \end{minted}
 
         \vspace{1em}

@@ -63,7 +63,7 @@
         \begin{minted}{c}
 return_type function_name(parameter_list) {
     // body of the function
-    return the_return_value;  // optional
+    return the_return_value;  // not needed if return_type is void
 }
         \end{minted}
 
@@ -106,7 +106,7 @@ int square(int n) {
             \item The return statement sends a value back to the calling code
             \item The return value can be assigned to a variable: \mintinline{c}|int s = square(5);|
             \item The return value can also be passed as an argument to another function: \mintinline{c}|printf("%d", square(10));|
-            \item Without return values, the above two line would not be possible
+            \item Without return values, the above two lines would not be possible
         \end{itemize}
     \end{frame}
 
@@ -132,7 +132,7 @@ sum = add(4, 6);     // multiple parameters
 
     \begin{frame}{Types of Functions}
         \begin{itemize}
-            \item Library functions - predefined in header files like \textttbg{printf()}, \textttbg{scanf()}, \textttbg{sqrt()}
+            \item Library functions - declared in header files, for example \textttbg{printf()}, \textttbg{scanf()}, \textttbg{sqrt()}
             \item User-defined functions - created by the programmer
         \end{itemize}
     \end{frame}

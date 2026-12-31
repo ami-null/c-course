@@ -6,7 +6,7 @@ int main() {
     // implicit typecasting (int -> float):
     d = i;
     printf("Value of i (int): %d\n", i);
-    printf("Value of d (double): %f\n", d);
+    printf("Value of d (float): %f\n", d);
 
     // implicit typecasting (float -> int):
     j = e;

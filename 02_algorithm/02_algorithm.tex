@@ -31,7 +31,7 @@
     \section{Introduction}
     \begin{frame}{Introduction}
         \begin{itemize}
-            \item Algorithms, flowcharts, and pseudocode are essential tools for problem-solving
+            \item Algorithms and flowcharts are essential tools for problem-solving
             \item They provide a bridge between problem analysis and actual programming
             \item This lecture introduces their concepts, notations, and best practices
         \end{itemize}
@@ -87,8 +87,8 @@
             \item Control flow or control structure can be divided into a few types:
             \begin{itemize}
                 \item \textbf{Sequence}: step by step execution of commands from top to bottom
-                \item \textbf{Selection} or \textbf{conditional execution}: exceuting a codeblock if certain conditions are met (if-else statement)
-                \item \textbf{Iteration} or \textbf{loop}: repeatedly executing a block of code or commands while a certain condition is true, stop the loop if the codition is no longer true
+                \item \textbf{Selection} or \textbf{conditional execution}: executing a code block if certain conditions are met (if-else statement)
+                \item \textbf{Iteration} or \textbf{loop}: repeatedly executing a block of code or commands while a certain condition is true, stop the loop if the condition is no longer true
             \end{itemize}
             \item Every program can be built using the three structures
         \end{itemize}
@@ -130,10 +130,13 @@
     \begin{frame}{Example Algorithm: Finding the Larger of Two Numbers}
         \begin{enumerate}
             \item Input two numbers, $a$ and $b$
-            \item If $a$ is larger than b:
+            \item If $a$ is larger than $b$:
             \begin{enumerate}[i]
-                \item Then, output a
-                \item Else, output b
+                \item Output $a$
+            \end{enumerate}
+            \item Else:
+            \begin{enumerate}[i]
+                \item Output $b$
             \end{enumerate}
         \end{enumerate}
     \end{frame}
@@ -142,7 +145,7 @@
     \begin{frame}{Iteration or Loops}
         \begin{itemize}
             \item \textbf{FOR loop}: repeatedly execute commands for a fixed number of times
-            \item \textbf{WHILE loop}: repeatedly execute a block of code while a condition is true. Usually, the number of iteration required until the condition becomes false, is not in known advanced
+            \item \textbf{WHILE loop}: repeatedly execute a block of code while a condition is true. Usually, the number of iterations required until the condition becomes false is not known in advance
             \item \textbf{DO-WHILE loop}: run the commands at least once, then repeat if condition holds
             \item Can have a loop inside another loop, it is known as nested looping
         \end{itemize}
@@ -184,7 +187,7 @@
             \item \textbf{Decision making}: Are conditional checks (IF-ELSE) required?
             \item \textbf{Repetition}: Are loops required, and should the output be shown once or repeatedly?
             \item \textbf{Loop control}: What condition starts and stops each loop?
-            \item \textbf{Recursion}: If recursion is used, what is the base case and how does the problem reduce?
+            % \item \textbf{Recursion}: If recursion is used, what is the base case and how does the problem reduce?
         \end{itemize}
     \end{frame}
 
@@ -392,7 +395,7 @@
     \begin{frame}{Common Pitfalls}
     \begin{itemize}
         \item Overcomplicating flowcharts with too many details
-        \item Ambiguous pseudocode (mixing multiple languages)
+        \item Ambiguous or vaguely worded steps
         \item Ignoring edge cases in algorithms
         \item Writing unstructured logic
     \end{itemize}
@@ -499,7 +502,7 @@
 
 
     \begin{frame}[fragile]{Example: Solution of Quadratic Equation}
-        The equation is given as: $ax^2 + bx + c = 0$
+        The equation is given as: $ax^2 + bx + c = 0$, where $a \neq 0$
 %         \begin{verbatim}
 % Start
 % Input a, b, c
@@ -594,9 +597,9 @@
 
     \begin{frame}[allowframebreaks]{Exercises}
         \begin{enumerate}
-            \item Design an algorithm and flow chart to find the largest of the three numbers
+            \item Design an algorithm and flow chart to find the largest of three numbers
             \item Develop an algorithm for computing the sum of the digits of a given integer
-            \item Write an algorithm and pseudocode to check whether a number is prime
+            \item Write an algorithm to check whether a number is prime
             \item Write an algorithm for the Euclidean algorithm of finding GCD of two integers
             \item Write an algorithm for finding the LCM of two integers
             \item Draw a flowchart to find whether a given number is positive, negative, or zero

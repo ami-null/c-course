@@ -6,7 +6,7 @@ int main(){
         printf("Cannot open file.\n");
         return 1;
     }
-    fputs("Hellow, world!\n", fp);
+    fputs("Hello, world!\n", fp);
     fprintf(fp, "This is an integer: %d\n", 10);
     fputc('X', fp);    // single character
 

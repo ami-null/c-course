@@ -134,7 +134,7 @@ if(condition1){
     \section{Nested \textttbg{if} Statements}
 
     \begin{frame}[fragile]{Nested \texttt{if} Statements}
-        Sometimes, it necessary to put an \textttbg{if} statement inside another. This is called nested statements. Can have as many levels of nesting as necessary.
+        Sometimes, it is necessary to put an \textttbg{if} statement inside another. This is called nested statements. Can have as many levels of nesting as necessary.
 
         \begin{minted}{c}
 if(cond1){
@@ -181,10 +181,10 @@ for(initialization; condition; update){
 }
         \end{minted}
 
-        The elements (initialization, condition and update) inside the for keyword, can be ommitted. For example,
+        The elements (initialization, condition and update) inside the for keyword, can be omitted. For example,
         \begin{itemize}
             \item Initialization can be performed before the \textttbg{for} keyword
-            \item Condition and update can moved inside the loop body
+            \item Condition and update can be moved inside the loop body
             \item \textttbg{for(;;)\{...\}} creates an infinite loop
         \end{itemize}
     \end{frame}
@@ -235,7 +235,7 @@ while(condition){
 
     \begin{frame}{Example: Greatest Common Divisor (GCD)}
         \begin{itemize}
-            \item The GCD of two integers $a$ and $b$ is $c$ if both $a$ and $b$ are divisible by $c$
+            \item The GCD of two positive integers $a$ and $b$ is the largest integer that divides both $a$ and $b$
             \item First, assume that the smaller number is the GCD
             \item Then check if both $a$ and $b$ are divisible by the assumed GCD. If not, then decrement the assumed value by 1
             \item Keep repeating this process until both $a$ and $b$ are found to be divisible
@@ -324,6 +324,7 @@ do{
         \inputminted[
             linenos, 
         ]{c}{../code-examples/06_17_do-while_input-validation.c}
+        This program assumes that the user enters an integer.
     \end{frame}
 
 

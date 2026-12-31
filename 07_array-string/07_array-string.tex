@@ -194,8 +194,8 @@ Note: individual characters denoted by single quotes, whereas strings are denote
 
     \begin{frame}[fragile]{Reading Strings from User}
         \begin{itemize}
-            \item Avoid \textttbg{gets()} (unsafe). Use \textttbg{fgets()} or \textttbg{scanf("\%s", ...)}
-            \item \textttbg{scanf("\%s", s);} reads until whitespace, does not read spaces
+            \item Avoid \textttbg{gets()} (unsafe). Use \textttbg{fgets()}, or \textttbg{scanf()} with a maximum length
+            \item \textttbg{scanf("\%19s", s);} reads at most 19 characters (for \textttbg{char s[20]}), stops at whitespace
             \item \textttbg{fgets(s, size, stdin);} reads a whole line (including spaces)
             \item However, the string from \textttbg{fgets()} includes newline (\verb|'\n'|)
             \item May want to trim this newline (trimming it, is often not required, depends on use case)
@@ -210,9 +210,9 @@ Note: individual characters denoted by single quotes, whereas strings are denote
 
         Note that in \textttbg{scanf()}, we provided \textttbg{username} as the second argument and not \textttbg{\&username}.
         
-        This is because \textttbg{username} itself holds the memory address of the character array.
+        This is because an array name passed to a function is converted to the address of its first element.
 
-        Recall that the \textttbg{\&var} returns the memory address of the variable named \textttbg{var}.
+        Recall that \textttbg{\&var} gives the memory address of \textttbg{var}.
     \end{frame}
 
 
@@ -277,7 +277,7 @@ Note: individual characters denoted by single quotes, whereas strings are denote
     \end{frame}
 
 
-    \begin{frame}{Example: Upper-case and Lower-case Conversion (Manual)}
+    \begin{frame}{Example: Upper-case Conversion Using \texttt{toupper()}}
         \inputminted[
             linenos, 
         ]{c}{../code-examples/07_12_strings-toupper.c}
@@ -307,9 +307,9 @@ Note: individual characters denoted by single quotes, whereas strings are denote
 
     \begin{frame}{Array Variable and Memory}
         \begin{itemize}
-            \item \textbf{Important note:} In many contexts (for example, when passing to a function), the array name (say, \textttbg{arr}) is a pointer to the first element (details on pointers in upcoming lectures)
-            \item Meaning that, \textttbg{arr} actually holds the memory address in which the first element of the array is stored
-            \item To summarize: the array name points to a contiguous block of memory starting at the first element of the array
+            \item \textbf{Important note:} In most contexts (for example, when passing to a function), the array name (say, \textttbg{arr}) is converted to a pointer to the first element (details on pointers in upcoming lectures)
+            \item Meaning that, \textttbg{arr} then gives the memory address at which the first element of the array is stored
+            \item However, an array is not itself a pointer variable: \textttbg{sizeof(arr)} gives the size of the whole array, not of a pointer
         \end{itemize}
     \end{frame}
 

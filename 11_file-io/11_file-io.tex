@@ -48,7 +48,7 @@
         \begin{itemize}
             \item Files are accessed using file pointers: \textttbg{FILE *}
             \item A \textttbg{FILE *} variable does not hold actual file content
-            \item It holds information about the connection: current position, status, buffering, mode, etc.
+            \item It points to a \textttbg{FILE} object, which holds information about the connection: current position, status, buffering, mode, etc.
         \end{itemize}
     \end{frame}
 
@@ -111,11 +111,11 @@ if(fp == NULL){
             \item Prevents file corruption
         \end{itemize}
 
-        If a program ends without closing files, the OS usually closes them, but:
+        If a program ends normally, any open files are closed automatically, but:
         \begin{itemize}
-            \item This is unreliable
-            \item Buffered content may be lost
-            \item Considered bad programming practice
+            \item Buffered content may be lost if the program crashes
+            \item A long-running program may run out of file descriptors
+            \item Relying on this is considered bad programming practice
         \end{itemize}
     \end{frame}
 

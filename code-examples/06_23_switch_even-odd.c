@@ -7,7 +7,7 @@ int main(){
         case 0:
             printf("even\n");
             break;
-        case 1:
+        default:    // n%2 is 1 or -1
             printf("odd\n");
             break;
     }

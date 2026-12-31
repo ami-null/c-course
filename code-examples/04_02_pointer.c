@@ -4,6 +4,6 @@ int main(){
     int x = 10;
     int *p = &x;    // p points to x
 
-    printf("%x", p);    // prints the hex address of x
+    printf("%p", (void *)p);    // address of x
     printf("\n%d", *p);    // prints 10
 }

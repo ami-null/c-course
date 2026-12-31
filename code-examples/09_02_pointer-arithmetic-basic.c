@@ -3,8 +3,8 @@
 int main(){
     int x, *p = &x;
     
-    printf("Address of x = %d\n", p);
-    printf("Size of a single integer = %d\n", sizeof(x));
-    printf("Adress after adding 1 = %d\n", p+1);
-    printf("Adress after adding 2 = %d\n", p+2);
+    printf("Address of x: %p\n", (void *)p);
+    printf("Size of an int: %zu\n", sizeof(x));
+    printf("p + 1: %p\n", (void *)(p+1));
+    printf("p + 2: %p\n", (void *)(p+2));
 }

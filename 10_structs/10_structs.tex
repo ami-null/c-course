@@ -77,14 +77,14 @@ struct Student {
 
 
     \begin{frame}[fragile]{Declaring Structure Variables}
-        Three variable of the type \textttbg{struct Student} have been defined below:
+        Three variables of the type \textttbg{struct Student} have been defined below:
         \begin{minted}{c}
 struct Student s;
 struct Student t, class_monitor;
         \end{minted}
 
         \vspace{1em}
-        NOTE: While structures are defined outside functions, structure variables are defined \emph{inside} functions.
+        NOTE: While structures are usually defined outside functions, structure variables are usually defined \emph{inside} functions (they can also be global).
     \end{frame}
 
 
@@ -100,7 +100,7 @@ struct Student b = {
         \end{minted}
 
     \vspace{1em}
-    Can also keep one or more fields uninitialzied:
+    Omitted fields are set to zero (here, \textttbg{name} is an empty string):
     
         \begin{minted}{c}
 struct Student c = {

@@ -3,8 +3,8 @@
 
 int main() {
     char a[20], b[20];
-    scanf("%s", a);
-    scanf("%s", b);
+    scanf("%19s", a);
+    scanf("%19s", b);
     if (strcmp(a, b) == 0)
         printf("Same");
     else
