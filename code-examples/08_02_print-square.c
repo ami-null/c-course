@@ -6,5 +6,4 @@ void printSquare(int n){
 
 int main(){
     printSquare(5);
-    return 0;
 }

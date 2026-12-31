@@ -6,5 +6,4 @@ int getSquare(int n){
 
 int main(){
     printf("The square of 5 is %d", getSquare(5));
-    return 0;
 }

@@ -7,5 +7,4 @@ int meaningOfLife(){
 int main(){
     int meaning = meaningOfLife();
     printf("The meaning of life is %d\n", meaning);
-    return 0;
 }

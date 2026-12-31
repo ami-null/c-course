@@ -10,5 +10,4 @@ void showSquare(int x){
 
 int main(){
     showSquare(7);
-    return 0;
 }

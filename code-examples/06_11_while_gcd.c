@@ -2,7 +2,7 @@
 
 int main(){
     int a, b, gcd;
-    scanf("%d %d", &a, &b);
+    scanf("%d %d", &a, &b);    // positive integers
     
     if(a < b){
         gcd = a;
