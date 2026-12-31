@@ -26,6 +26,8 @@ An introductory programming course using C. It covers algorithms and flowcharts,
 
 Download link for each lecture is given below. The programs used in the lectures are in the [code-examples](https://github.com/ami-null/c-course/tree/main/code-examples) folder, where the first number in each file name is the lecture number.
 
+<div class="table-center" markdown="1">
+
 <!-- LECTURES:START -->
 
 | # | Title | Slides |
@@ -43,6 +45,8 @@ Download link for each lecture is given below. The programs used in the lectures
 | 11 | File I/O in C | [Download](https://raw.githubusercontent.com/ami-null/c-course/main/11_file-io/11_file-io.pdf) |
 
 <!-- LECTURES:END -->
+
+</div>
 
 ## License
 
