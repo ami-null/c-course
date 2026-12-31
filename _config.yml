@@ -1,2 +1,51 @@
 title: Programming with C
-theme: jekyll-theme-cayman
+description: ""
+show_title: true
+show_description: false
+theme_toggle: true
+
+remote_theme: ami-null/simple-ghp-theme
+plugins:
+  - jekyll-remote-theme
+  - jekyll-readme-index
+  - jekyll-default-layout
+
+titles_from_headings:
+  enabled: false
+
+header:
+  sticky: true      # false = scrolls away instead of staying pinned
+  layout: inside    # inside | outside | full
+
+max_width: 1000px    # width of the content column; theme default is 800px
+
+#favicon:
+
+#font:
+#  name:
+
+nav_links:
+  - text: Md. Aminul Islam Shazid
+    url: https://github.com/ami-null
+    sticky: true    # stays visible on small screens
+
+toc:
+  enabled: false
+
+syntax_highlighting:
+  enabled: false
+
+math:
+  enabled: false
+
+footer_links:
+  - title: Course
+    links:
+      - text: GitHub repo
+        url: https://github.com/ami-null/c-course
+  - title: Connect
+    links:
+      - text: My GitHub Profile
+        url: https://github.com/ami-null/
+
+copyright: '&copy; 2026 Md. Aminul Islam Shazid. Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.'
